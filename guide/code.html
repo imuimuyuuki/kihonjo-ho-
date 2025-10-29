@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>分野別学習ロードマップ - FE-Roadmap</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0D9488",
+            "accent": "#F97316",
+            "background-light": "#F3F4F6",
+            "background-dark": "#111827",
+            "text-light": "#1F2937",
+            "text-dark": "#F9FAFB",
+            "card-light": "#FFFFFF",
+            "card-dark": "#1F2937",
+            "subtext-light": "#4B5563",
+            "subtext-dark": "#9CA3AF",
+            "border-light": "#E5E7EB",
+            "border-dark": "#374151"
+          },
+          fontFamily: {
+            "display": ["Inter", "Noto Sans JP", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-sm border-b border-border-light dark:border-border-dark">
+<div class="container mx-auto px-4">
+<div class="flex items-center justify-between whitespace-nowrap h-16">
+<div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clippath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-xl font-bold">FE-Roadmap</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-sm font-medium transition-colors hover:text-primary" href="#">ロードマップ</a>
+<a class="text-sm font-medium transition-colors hover:text-primary" href="#">模擬試験</a>
+<a class="text-sm font-medium transition-colors hover:text-primary" href="#">フォーラム</a>
+<a class="text-sm font-medium transition-colors hover:text-primary" href="#">マイページ</a>
+</div>
+<div class="flex gap-2">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-gray-200/80 dark:bg-gray-700/80 text-sm font-bold transition-colors hover:bg-gray-300 dark:hover:bg-gray-600">
+<span class="truncate">ログイン</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">会員登録</span>
+</button>
+</div>
+</div>
+<div class="md:hidden">
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="container mx-auto px-4 py-8 md:py-16">
+<div class="layout-content-container flex flex-col max-w-5xl mx-auto">
+<!-- Page Heading -->
+<div class="flex flex-col gap-3 text-center mb-12">
+<p class="text-4xl md:text-5xl font-black tracking-tighter text-text-light dark:text-text-dark">分野別学習ロードマップ</p>
+<p class="text-base md:text-lg text-subtext-light dark:text-subtext-dark max-w-3xl mx-auto">
+            自分に合った学習計画を立てて、最短での合格を目指しましょう。各分野のステップバイステップガイドで学習の全体像を掴むことができます。
+          </p>
+</div>
+<!-- Section: テクノロジ系 -->
+<section class="mb-12">
+<h2 class="text-2xl md:text-3xl font-bold tracking-tight px-4 pb-4 pt-5 border-b border-border-light dark:border-border-dark mb-6">テクノロジ系</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card -->
+<div class="flex flex-col gap-4 p-6 bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark transition-all hover:shadow-lg hover:-translate-y-1">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">code</span>
+</div>
+<h3 class="text-lg font-bold">プログラミング</h3>
+</div>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">基礎から応用まで、プログラムの仕組みを理解するロードマップ。</p>
+<button class="mt-auto flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">学習を始める</span>
+</button>
+</div>
+<!-- Card -->
+<div class="flex flex-col gap-4 p-6 bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark transition-all hover:shadow-lg hover:-translate-y-1">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">lan</span>
+</div>
+<h3 class="text-lg font-bold">ネットワーク</h3>
+</div>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">通信の基本から最新技術までを網羅し、全体像を掴みます。</p>
+<button class="mt-auto flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">学習を始める</span>
+</button>
+</div>
+<!-- Card -->
+<div class="flex flex-col gap-4 p-6 bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark transition-all hover:shadow-lg hover:-translate-y-1">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">database</span>
+</div>
+<h3 class="text-lg font-bold">データベース</h3>
+</div>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">データの効率的な管理と操作方法を段階的に学びます。</p>
+<button class="mt-auto flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">学習を始める</span>
+</button>
+</div>
+<!-- Card -->
+<div class="flex flex-col gap-4 p-6 bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark transition-all hover:shadow-lg hover:-translate-y-1">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">security</span>
+</div>
+<h3 class="text-lg font-bold">セキュリティ</h3>
+</div>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">情報資産を守るための必須知識を体系的に習得します。</p>
+<button class="mt-auto flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">学習を始める</span>
+</button>
+</div>
+<!-- Card -->
+<div class="flex flex-col gap-4 p-6 bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark transition-all hover:shadow-lg hover:-translate-y-1">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">account_tree</span>
+</div>
+<h3 class="text-lg font-bold">アルゴリズムとデータ構造</h3>
+</div>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">効率的な問題解決の思考法を身につけるためのガイド。</p>
+<button class="mt-auto flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">学習を始める</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Section: マネジメント系 -->
+<section class="mb-12">
+<h2 class="text-2xl md:text-3xl font-bold tracking-tight px-4 pb-4 pt-5 border-b border-border-light dark:border-border-dark mb-6">マネジメント系</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card -->
+<div class="flex flex-col gap-4 p-6 bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark transition-all hover:shadow-lg hover:-translate-y-1">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">assignment</span>
+</div>
+<h3 class="text-lg font-bold">プロジェクトマネジメント</h3>
+</div>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">プロジェクトを成功に導くための知識と手法を学びます。</p>
+<button class="mt-auto flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">学習を始める</span>
+</button>
+</div>
+<!-- Card -->
+<div class="flex flex-col gap-4 p-6 bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark transition-all hover:shadow-lg hover:-translate-y-1">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">support_agent</span>
+</div>
+<h3 class="text-lg font-bold">サービスマネジメント</h3>
+</div>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">ITサービスの品質を維持・向上させるための管理手法。</p>
+<button class="mt-auto flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">学習を始める</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Section: ストラテジ系 -->
+<section class="mb-12">
+<h2 class="text-2xl md:text-3xl font-bold tracking-tight px-4 pb-4 pt-5 border-b border-border-light dark:border-border-dark mb-6">ストラテジ系</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card -->
+<div class="flex flex-col gap-4 p-6 bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark transition-all hover:shadow-lg hover:-translate-y-1">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">lightbulb</span>
+</div>
+<h3 class="text-lg font-bold">システム戦略</h3>
+</div>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">経営目標達成のためのITシステム企画・立案スキル。</p>
+<button class="mt-auto flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">学習を始める</span>
+</button>
+</div>
+<!-- Card -->
+<div class="flex flex-col gap-4 p-6 bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark transition-all hover:shadow-lg hover:-translate-y-1">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">business_center</span>
+</div>
+<h3 class="text-lg font-bold">経営戦略</h3>
+</div>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">企業の競争優位性を確保するための戦略的思考を養います。</p>
+<button class="mt-auto flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">学習を始める</span>
+</button>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<div class="mt-8">
+<div class="bg-accent/10 dark:bg-accent/20 border-l-4 border-accent p-6 rounded-lg flex flex-col sm:flex-row items-center justify-between gap-6">
+<div class="flex-1">
+<h3 class="text-xl font-bold text-accent">My学習プランを作成</h3>
+<p class="text-subtext-light dark:text-subtext-dark mt-1">ロードマップを元に、あなただけのオリジナル学習計画を立てて進捗を管理しましょう。</p>
+</div>
+<button class="w-full sm:w-auto flex-shrink-0 flex items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-accent text-white font-bold transition-opacity hover:opacity-90">
+<span>今すぐ作成する</span>
+<span class="material-symbols-outlined ml-2">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
